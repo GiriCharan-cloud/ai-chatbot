@@ -1,0 +1,18 @@
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets & Environment Variables (NEVER commit API keys!)
+.env
+.env.*
+*.key
+
+# Node / Optional tooling
+node_modules/
+npm-debug.log*
+
+# Editor temporary files
+*.swp
+*.swo
+.vscode/*.log

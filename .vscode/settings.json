@@ -1,0 +1,9 @@
+{
+  "editor.tabSize": 2,
+  "editor.formatOnSave": true,
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": true,
+  "liveServer.settings.port": 5500,
+  "git.autofetch": true,
+  "explorer.excludeGitIgnore": false
+}
